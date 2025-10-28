@@ -16,4 +16,8 @@ class Person {
     void introduce() {
         System.out.println("Hi, I'm " + name + ", age " + age);
     }
+
+    public String getUniversityName() {
+        return universityName;
+    }
 }
